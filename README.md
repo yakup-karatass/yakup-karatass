@@ -1,6 +1,6 @@
 # Hi, I'm Yakup
 
-I'm an AI engineer and a third-year Computer Engineering student at Gazi University in Turkey. I like building things all the way down: a model, the service around it, and sometimes the microcontroller it runs on. I care about proving that what I build works, so most of my projects ship with tests, benchmarks or a validation report.
+I'm an AI engineer and a final-year (4th year) Computer Engineering student at Gazi University in Turkey. I like building things all the way down: a model, the service around it, and sometimes the microcontroller it runs on. I care about proving that what I build works, so most of my projects ship with tests, benchmarks or a validation report.
 
 I'm looking for internships and junior roles in AI, backend or robotics. The quickest way to reach me is [email](mailto:karatass.yakup@gmail.com) or [LinkedIn](https://www.linkedin.com/in/yakup-karatas/).
 
