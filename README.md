@@ -84,11 +84,11 @@ My graduation project. Devices in an ad-hoc network choose the next hop for each
 ## Recently active
 
 <!-- recent starts -->
+- [bioinformatics_project](https://github.com/yakup-karatass/bioinformatics_project): CRISPR-Cas9 guide design and genome-wide off-target search: C++ FM-index and a CNN-BiLSTM risk model <sub>(2026-12-25)</sub>
+- [Otonomous_Dash_Tracker](https://github.com/yakup-karatass/Otonomous_Dash_Tracker): ROS 2 / Gazebo self-driving car: lane following, overtaking and obstacle avoidance with classical computer vision <sub>(2026-12-24)</sub>
 - [Monte_Carlo_Service](https://github.com/yakup-karatass/Monte_Carlo_Service): RiskLens: Monte Carlo investment risk engine running 100,000 scenarios in the browser (Rust + WebAssembly) <sub>(2026-12-23)</sub>
 - [usta](https://github.com/yakup-karatass/usta): A coding skill for Claude Code, Codex CLI and Antigravity CLI. Your lead writes code and tests, delegates parallel work in Git worktrees, and verifies the result. Works solo or with a team <sub>(2026-12-22)</sub>
 - [finishing_project](https://github.com/yakup-karatass/finishing_project): Security-aware routing for wireless ad-hoc networks using fuzzy logic and multi-agent reinforcement learning <sub>(2026-12-20)</sub>
-- [bioinformatics_project](https://github.com/yakup-karatass/bioinformatics_project): CRISPR-Cas9 guide design and genome-wide off-target search: C++ FM-index and a CNN-BiLSTM risk model <sub>(2026-12-20)</sub>
-- [Otonomous_Dash_Tracker](https://github.com/yakup-karatass/Otonomous_Dash_Tracker): ROS 2 / Gazebo self-driving car: lane following, overtaking and obstacle avoidance with classical computer vision <sub>(2026-12-05)</sub>
 <!-- recent ends -->
 
 ## Competitions
